@@ -261,6 +261,7 @@ namespace Projem
                          personel_kullanici_ad AS [Kullanıcı Adı]
                          FROM Personel
                          WHERE personel_aktif = 1
+                         AND ISNULL(personel_kullanici_ad, N'') <> N'admin'
                          ORDER BY personel_id";
             using (SqlConnection con = new SqlConnection(Baglanti))
             using (SqlDataAdapter da = new SqlDataAdapter(sql, con))
