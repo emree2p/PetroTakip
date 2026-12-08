@@ -34,12 +34,16 @@ Sunucu adını SSMS açılışındaki **"Server name"** kutusundan görebilirsin
 ```
 
 ## Uygulamaya Giriş
-Veri Tabanı ile uğraşmak istenmezse
-##admin
-##admin
-yazarakta girilebilir
 
-Uygulamaya girebilmek için önce veritabanında kendi kullanıcı adını ve şifreni tanımlaman gerekir.
+### Hızlı giriş (veritabanıyla uğraşmadan)
+Hazır bir yönetici hesabı tanımlıdır, doğrudan bununla giriş yapabilirsin:
+
+| Kullanıcı adı | Şifre |
+|---|---|
+| `admin` | `admin` |
+
+### Kendi hesabınla giriş (isteğe bağlı)
+Kendi adına bir kullanıcı adı ve şifre tanımlamak istersen:
 
 1. SSMS'te yeni sorgu penceresi açıp şunu çalıştır:
 
