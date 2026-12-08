@@ -1,0 +1,508 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="kart_satis1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-satis.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_sorun_mevcut" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-sorun-mevcut.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_sorun_pompa" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-sorun-pompa.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_sorun_cozulen" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-sorun-cozulen.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_sorun_stok" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-sorun-stok.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_satis_ciro" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-satis-ciro.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_satis_ortalama" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-satis-ortalama.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_satis_litre" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-satis-litre.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="arama" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\arama.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_kasa_cikan" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-kasa-cikan.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_kasa_giren" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-kasa-giren.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_kasa_ay" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-kasa-ay.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_kasa_zarar" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-kasa-zarar.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_personel_kasiyer" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-personel-kasiyer.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_personel_yonetici" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-personel-yonetici.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tank_benzin_40" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tank_benzin_40.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tank_benzin_50" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tank_benzin_50.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tank_benzin_60" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tank_benzin_60.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tank_benzin_70" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tank_benzin_70.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tank_benzin_80" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tank_benzin_80.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tank_benzin_90" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tank_benzin_90.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tank_benzin_100" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tank_benzin_100.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tank_lpg_0" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tank_lpg_0.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tank_lpg_10" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tank_lpg_10.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tank_lpg_20" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tank_lpg_20.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tank_lpg_30" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tank_lpg_30.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tank_lpg_40" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tank_lpg_40.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tank_lpg_50" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tank_lpg_50.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tank_lpg_60" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tank_lpg_60.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tank_lpg_70" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tank_lpg_70.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tank_lpg_80" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tank_lpg_80.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tank_lpg_90" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tank_lpg_90.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tank_lpg_100" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tank_lpg_100.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tank_motorin_0" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tank_motorin_0.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tank_motorin_10" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tank_motorin_10.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tank_motorin_20" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tank_motorin_20.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tank_motorin_30" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tank_motorin_30.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tank_motorin_40" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tank_motorin_40.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tank_motorin_50" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tank_motorin_50.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tank_motorin_60" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tank_motorin_60.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tank_motorin_70" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tank_motorin_70.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tank_motorin_80" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tank_motorin_80.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tank_motorin_90" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tank_motorin_90.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tank_motorin_100" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tank_motorin_100.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tank_benzin_0" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tank_benzin_0.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tank_benzin_10" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tank_benzin_10.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tank_benzin_20" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tank_benzin_20.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tank_benzin_30" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tank_benzin_30.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_tank_motorin" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-tank-motorin.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_tank_benzin" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-tank-benzin.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_tank_motorin_secili" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-tank-motorin-secili.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_tank_lpg" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-tank-lpg.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_tank_lpg_secili" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-tank-lpg-secili.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_tank_benzin_secili" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-tank-benzin-secili.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="secili_LPG" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-secili-tank-lpg.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="secili_Motorin" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-secili-tank-motorin.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="secili_Benzin" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-secili-tank-benzin.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="logo_sidebar" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\logo-sidebar.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_pompa_motorin" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-pompa-v2-motorin.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_pompa_lpg" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-pompa-v2-lpg.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_pompa_lpg_secili" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-pompa-v2-lpg-secili.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_pompa_benzin_secili" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-pompa-v2-benzin-secili.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_pompa_benzin" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-pompa-v2-benzin.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_pompa_motorin_secili" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-pompa-v2-motorin-secili.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_kp_pompa_benzin" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-kp-pompa-benzin.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_kp_pompa_lpg" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-kp-pompa-lpg.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_kp_ciro" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-kp-ciro.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_kp_litre" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-kp-litre.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_kp_net" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-kp-net.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_kp_pompa_motorin" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-kp-pompa-motorin.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_kp_uyari" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-kp-uyari.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="btn_rapor" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\btn_rapor.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="btn_tank_dolum" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\btn_tank_dolum.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="btn_yeni_satis" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\btn_yeni_satis.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="ikon_litre" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\ikon_litre.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_ust_uyari" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-ust-uyari.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_ozet_ortalama" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-ozet-ortalama.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_ozet_litre" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-ozet-litre.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_ozet_ciro" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-ozet-ciro.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_ust_net_zarar" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-ust-net.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="menu_raporlar_aktif" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\menu_raporlar_aktif.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="menu_satislar" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\menu_satislar.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="menu_satislar_aktif" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\menu_satislar_aktif.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="menu_sorunlar" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\menu_sorunlar.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="menu_sorunlar_aktif" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\menu_sorunlar_aktif.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="menu_stoklar" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\menu_stoklar.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="menu_stoklar_aktif" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\menu_stoklar_aktif.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="menu_tanklar" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\menu_tanklar.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="menu_tanklar_aktif" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\menu_tanklar_aktif.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="menu_kasa" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\menu_kasa.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="menu_kasa_aktif" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\menu_kasa_aktif.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="menu_kontrol" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\menu_kontrol.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="menu_kontrol_aktif" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\menu_kontrol_aktif.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="menu_personeller" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\menu_personeller.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="menu_personeller_aktif" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\menu_personeller_aktif.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="menu_pompalar" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\menu_pompalar.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="menu_pompalar_aktif" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\menu_pompalar_aktif.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="menu_raporlar" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\menu_raporlar.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_stok_benzin" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-stok-benzin.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_stok_lpg" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-stok-lpg.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_stok_motorin" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-stok-motorin.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_stok_secili1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-stok-secili.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_kasa_secili1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-kasa-secili.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_satis_secili1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-satis-secili.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="ikon_baslik_satis" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\ikon_baslik_satis.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="ikon_baslik_pompa" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\ikon_baslik_pompa.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="ikon_baslik_ozet" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\ikon_baslik_ozet.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="ikon_cikis" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\ikon_cikis.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="ikon_kilit" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\ikon_kilit.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="ikon_kullanici" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\ikon_kullanici.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="ikon_yukari" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\ikon_yukari.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="logo_giris" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\logo-giris.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="goz" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\eye.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kapali_goz" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\eye-off.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_ust_net_kar" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart_ust_net_kar.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_personel_pompaci" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-personel-pompaci.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_personel_personel" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-personel-personel.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_kasa_kar" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-kasa-kar.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="petrotakip" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\petrotakip.ico;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="kart_stok1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-stok (1).png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_kasa1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-kasa.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_rapor_kasa" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-rapor-kasa.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_rapor_kasa_secili" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-rapor-kasa-secili.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_rapor_oturum" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-rapor-oturum.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_rapor_oturum_secili" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-rapor-oturum-secili.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_rapor_satis" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-rapor-satis.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_rapor_satis_secili" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-rapor-satis-secili.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_rapor_stok" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-rapor-stok.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart_rapor_stok_secili" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart-rapor-stok-secili.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+</root>
