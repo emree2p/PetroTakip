@@ -196,8 +196,8 @@
         }
         private void btnBaslat_Click(object sender, EventArgs e)
         {
-             int i = secilenPompa - 1;
-            bool gecerliPlaka = Regex.IsMatch(pompaPlakalar[i].Replace(" ", ""), @"^(0[1-9]|[1-7][0-9]|8[01])([A-PR-VYZ]{1}\d{4,5}|[A-PR-VYZ]{2}\d{3,4}|[A-PR-VYZ]{3}\d{2,3})$");
+            int i = secilenPompa - 1;
+            bool gecerliPlaka = Regex.IsMatch(pompaPlakalar[i].Replace(" ", ""), @"^(0[1-9]|[1-7][0-9]|8[01])(?:[A-PR-VYZ](?!0+$)\d{2,5}|[A-PR-VYZ]{2}(?!0+$)\d{2,4}|[A-PR-VYZ]{3}(?!0+$)\d{2,3})$");
 
             if (VeriTabani.DurumGetir(secilenPompa) == "Arızalı")
             {

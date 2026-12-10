@@ -44,9 +44,9 @@ public partial class kntPanel : Form
         {
             await VeriTabani.FiyatGuncelle();
         }
-        catch (Exception ex)
+        catch 
         {
-            MessageBox.Show($"Fiyat güncelleme sırasında bir hata oluştu: {ex.Message}", "Hata", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            
         }
     }
     private async void kntPanel_Shown(object sender, EventArgs e)
@@ -309,10 +309,15 @@ public partial class kntPanel : Form
         SatisGrafik.Series["Alan"].Points.Clear();
         SatisGrafik.Series["Cizgi"].Points.Clear();
 
+        // Noktalar yan yana, sırayla dizilsin
+        SatisGrafik.Series["Alan"].IsXValueIndexed = true;
+        SatisGrafik.Series["Cizgi"].IsXValueIndexed = true;
+
         for (int saat = 0; saat <= 23; saat++)
         {
-            SatisGrafik.Series["Alan"].Points.AddXY(saat + ":00", saatToplam[saat]);
-            SatisGrafik.Series["Cizgi"].Points.AddXY(saat + ":00", saatToplam[saat]);
+            string etiket = saat.ToString("00") + ":00";
+            SatisGrafik.Series["Alan"].Points.AddXY(etiket, saatToplam[saat]);
+            SatisGrafik.Series["Cizgi"].Points.AddXY(etiket, saatToplam[saat]);
         }
 
         SatisGrafik.ChartAreas[0].AxisX.Interval = 2;

@@ -293,7 +293,7 @@
             pnlIslem.Location = new Point(749, 100);
             pnlIslem.Name = "pnlIslem";
             pnlIslem.ShadowDecoration.CustomizableEdges = customizableEdges16;
-            pnlIslem.Size = new Size(300, 466);
+            pnlIslem.Size = new Size(300, 435);
             pnlIslem.TabIndex = 24;
             // 
             // tutar
@@ -466,7 +466,7 @@
             btnBaslat.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
             btnBaslat.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
             btnBaslat.FillColor = Color.FromArgb(21, 128, 68);
-            btnBaslat.Font = new Font("Nexa Heavy", 13F, FontStyle.Bold);
+            btnBaslat.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 162);
             btnBaslat.ForeColor = Color.White;
             btnBaslat.HoverState.FillColor = Color.FromArgb(22, 163, 74);
             btnBaslat.HoverState.ForeColor = Color.White;
@@ -491,15 +491,15 @@
             btnTamamla.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
             btnTamamla.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
             btnTamamla.FillColor = Color.FromArgb(251, 191, 36);
-            btnTamamla.Font = new Font("Nexa Heavy", 11F, FontStyle.Bold, GraphicsUnit.Point, 162);
+            btnTamamla.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold);
             btnTamamla.ForeColor = Color.FromArgb(26, 22, 8);
             btnTamamla.HoverState.FillColor = Color.FromArgb(252, 211, 77);
             btnTamamla.HoverState.ForeColor = Color.White;
             btnTamamla.ImeMode = ImeMode.NoControl;
-            btnTamamla.Location = new Point(20, 350);
+            btnTamamla.Location = new Point(20, 361);
             btnTamamla.Name = "btnTamamla";
             btnTamamla.ShadowDecoration.CustomizableEdges = customizableEdges12;
-            btnTamamla.Size = new Size(124, 42);
+            btnTamamla.Size = new Size(260, 42);
             btnTamamla.TabIndex = 22;
             btnTamamla.Text = "Satışı Tamamla";
             btnTamamla.Click += btnTamamla_Click;
@@ -516,7 +516,7 @@
             btnDurdur.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
             btnDurdur.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
             btnDurdur.FillColor = Color.FromArgb(220, 38, 38);
-            btnDurdur.Font = new Font("Nexa Heavy", 13F, FontStyle.Bold);
+            btnDurdur.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold);
             btnDurdur.ForeColor = Color.White;
             btnDurdur.HoverState.FillColor = Color.FromArgb(239, 68, 68);
             btnDurdur.HoverState.ForeColor = Color.White;
