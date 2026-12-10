@@ -681,6 +681,7 @@
             dgvKpSatis.GridColor = Color.FromArgb(42, 52, 68);
             dgvKpSatis.Location = new Point(23, 59);
             dgvKpSatis.Name = "dgvKpSatis";
+            dgvKpSatis.ReadOnly = true;
             dgvKpSatis.RowHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
             dataGridViewCellStyle10.Alignment = DataGridViewContentAlignment.MiddleLeft;
             dataGridViewCellStyle10.BackColor = Color.FromArgb(24, 31, 42);
@@ -705,6 +706,7 @@
             dgvKpSatis.ThemeStyle.HeaderStyle.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 162);
             dgvKpSatis.ThemeStyle.HeaderStyle.ForeColor = Color.FromArgb(148, 163, 184);
             dgvKpSatis.ThemeStyle.HeaderStyle.Height = 42;
+            dgvKpSatis.ThemeStyle.ReadOnly = true;
             dgvKpSatis.ThemeStyle.RowsStyle.BackColor = Color.FromArgb(24, 31, 42);
             dgvKpSatis.ThemeStyle.RowsStyle.BorderStyle = DataGridViewCellBorderStyle.None;
             dgvKpSatis.ThemeStyle.RowsStyle.Font = new Font("Segoe UI Semibold", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 162);
@@ -722,6 +724,7 @@
             colTarih1.DefaultCellStyle = dataGridViewCellStyle3;
             colTarih1.HeaderText = "Tarih";
             colTarih1.Name = "colTarih1";
+            colTarih1.ReadOnly = true;
             // 
             // colPompa1
             // 
@@ -730,6 +733,7 @@
             colPompa1.DefaultCellStyle = dataGridViewCellStyle4;
             colPompa1.HeaderText = "Pompa";
             colPompa1.Name = "colPompa1";
+            colPompa1.ReadOnly = true;
             // 
             // colYakit1
             // 
@@ -738,6 +742,7 @@
             colYakit1.DefaultCellStyle = dataGridViewCellStyle5;
             colYakit1.HeaderText = "Yakıt";
             colYakit1.Name = "colYakit1";
+            colYakit1.ReadOnly = true;
             // 
             // colPlaka
             // 
@@ -747,26 +752,29 @@
             colPlaka.FillWeight = 110F;
             colPlaka.HeaderText = "Plaka";
             colPlaka.Name = "colPlaka";
+            colPlaka.ReadOnly = true;
             // 
             // colLitre1
             // 
             colLitre1.DataPropertyName = "Litre";
-            dataGridViewCellStyle7.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle7.Alignment = DataGridViewContentAlignment.MiddleRight;
             dataGridViewCellStyle7.Format = "N2";
             dataGridViewCellStyle7.NullValue = null;
             colLitre1.DefaultCellStyle = dataGridViewCellStyle7;
             colLitre1.HeaderText = "Litre";
             colLitre1.Name = "colLitre1";
+            colLitre1.ReadOnly = true;
             // 
             // colTutar1
             // 
             colTutar1.DataPropertyName = "Tutar";
-            dataGridViewCellStyle8.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle8.Alignment = DataGridViewContentAlignment.MiddleRight;
             dataGridViewCellStyle8.Format = "C2";
             dataGridViewCellStyle8.NullValue = null;
             colTutar1.DefaultCellStyle = dataGridViewCellStyle8;
             colTutar1.HeaderText = "Tutar";
             colTutar1.Name = "colTutar1";
+            colTutar1.ReadOnly = true;
             // 
             // pnlDurum
             // 
@@ -2421,12 +2429,6 @@
         private Guna.UI2.WinForms.Guna2HtmlLabel satisOzeti;
         private Guna.UI2.WinForms.Guna2Panel pnlYonetim;
         private Guna.UI2.WinForms.Guna2Panel pnlIsletme;
-        private DataGridViewTextBoxColumn colTarih1;
-        private DataGridViewTextBoxColumn colPompa1;
-        private DataGridViewTextBoxColumn colYakit1;
-        private DataGridViewTextBoxColumn colPlaka;
-        private DataGridViewTextBoxColumn colLitre1;
-        private DataGridViewTextBoxColumn colTutar1;
         private Panel pnlOzetSatis;
         private Panel pnlOzetLitre;
         private Panel pnlOzetCiro;
@@ -2449,5 +2451,11 @@
         private Guna2Button btnSifre;
         private Guna2Button btnCikis;
         private Guna2Panel guna2Panel4;
+        private DataGridViewTextBoxColumn colTarih1;
+        private DataGridViewTextBoxColumn colPompa1;
+        private DataGridViewTextBoxColumn colYakit1;
+        private DataGridViewTextBoxColumn colPlaka;
+        private DataGridViewTextBoxColumn colLitre1;
+        private DataGridViewTextBoxColumn colTutar1;
     }
 }

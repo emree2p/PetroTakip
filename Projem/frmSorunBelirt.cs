@@ -20,8 +20,14 @@ namespace Projem
 
             lblPersonel.Text = GirisLog.AdSoyad;
 
-            cmbNerede.Items.AddRange(new string[] { "Pompa 1", "Pompa 2", "Pompa 3", "Pompa 4", "Pompa 5", "Pompa 6",
-                                                    "Tank 1", "Tank 2", "Tank 3", "Tank 4", "Tank 5", "Tank 6", "Diğer" });
+            cmbNerede.Items.AddRange(new string[] { 
+                "Pompa 1",
+                "Pompa 2",
+                "Pompa 3", 
+                "Pompa 4", 
+                "Pompa 5", 
+                "Pompa 6" 
+            });
         }
 
         private void btnKaydet_Click(object sender, EventArgs e)

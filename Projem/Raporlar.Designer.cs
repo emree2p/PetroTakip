@@ -253,6 +253,7 @@
             dgvRapor.GridColor = Color.FromArgb(42, 52, 68);
             dgvRapor.Location = new Point(11, 11);
             dgvRapor.Name = "dgvRapor";
+            dgvRapor.ReadOnly = true;
             dgvRapor.RowHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
             dataGridViewCellStyle4.Alignment = DataGridViewContentAlignment.MiddleLeft;
             dataGridViewCellStyle4.BackColor = Color.FromArgb(24, 31, 42);
@@ -278,6 +279,7 @@
             dgvRapor.ThemeStyle.HeaderStyle.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 162);
             dgvRapor.ThemeStyle.HeaderStyle.ForeColor = Color.FromArgb(148, 163, 184);
             dgvRapor.ThemeStyle.HeaderStyle.Height = 42;
+            dgvRapor.ThemeStyle.ReadOnly = true;
             dgvRapor.ThemeStyle.RowsStyle.BackColor = Color.FromArgb(24, 31, 42);
             dgvRapor.ThemeStyle.RowsStyle.BorderStyle = DataGridViewCellBorderStyle.None;
             dgvRapor.ThemeStyle.RowsStyle.Font = new Font("Segoe UI Semibold", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 162);

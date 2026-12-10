@@ -29,17 +29,17 @@
         private void InitializeComponent()
         {
             components = new System.ComponentModel.Container();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges3 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges4 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            DataGridViewCellStyle dataGridViewCellStyle10 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle11 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle17 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle18 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle12 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle13 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle14 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle15 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle16 = new DataGridViewCellStyle();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges1 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges2 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle8 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle9 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle3 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle4 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle5 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle6 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle7 = new DataGridViewCellStyle();
             pnlGiren = new Panel();
             lblGiren = new Label();
             pnlCikan = new Panel();
@@ -251,12 +251,12 @@
             pnlData.BorderThickness = 1;
             pnlData.Controls.Add(dgvScroll);
             pnlData.Controls.Add(dgvKasa);
-            pnlData.CustomizableEdges = customizableEdges3;
+            pnlData.CustomizableEdges = customizableEdges1;
             pnlData.FillColor = Color.FromArgb(24, 31, 42);
             pnlData.Location = new Point(24, 320);
             pnlData.Name = "pnlData";
             pnlData.Padding = new Padding(8);
-            pnlData.ShadowDecoration.CustomizableEdges = customizableEdges4;
+            pnlData.ShadowDecoration.CustomizableEdges = customizableEdges2;
             pnlData.Size = new Size(1025, 488);
             pnlData.TabIndex = 38;
             // 
@@ -284,47 +284,47 @@
             dgvKasa.AllowUserToDeleteRows = false;
             dgvKasa.AllowUserToResizeColumns = false;
             dgvKasa.AllowUserToResizeRows = false;
-            dataGridViewCellStyle10.BackColor = Color.FromArgb(29, 37, 50);
-            dataGridViewCellStyle10.Font = new Font("Segoe UI Semibold", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 162);
-            dataGridViewCellStyle10.ForeColor = Color.FromArgb(226, 232, 240);
-            dataGridViewCellStyle10.SelectionBackColor = Color.FromArgb(37, 99, 235);
-            dataGridViewCellStyle10.SelectionForeColor = Color.White;
-            dgvKasa.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle10;
+            dataGridViewCellStyle1.BackColor = Color.FromArgb(29, 37, 50);
+            dataGridViewCellStyle1.Font = new Font("Segoe UI Semibold", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 162);
+            dataGridViewCellStyle1.ForeColor = Color.FromArgb(226, 232, 240);
+            dataGridViewCellStyle1.SelectionBackColor = Color.FromArgb(37, 99, 235);
+            dataGridViewCellStyle1.SelectionForeColor = Color.White;
+            dgvKasa.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
             dgvKasa.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             dgvKasa.BackgroundColor = Color.FromArgb(24, 31, 42);
-            dataGridViewCellStyle11.Alignment = DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle11.BackColor = Color.FromArgb(30, 41, 59);
-            dataGridViewCellStyle11.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 162);
-            dataGridViewCellStyle11.ForeColor = Color.FromArgb(148, 163, 184);
-            dataGridViewCellStyle11.SelectionBackColor = Color.FromArgb(30, 41, 59);
-            dataGridViewCellStyle11.SelectionForeColor = Color.FromArgb(148, 163, 184);
-            dataGridViewCellStyle11.WrapMode = DataGridViewTriState.True;
-            dgvKasa.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle11;
+            dataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle2.BackColor = Color.FromArgb(30, 41, 59);
+            dataGridViewCellStyle2.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 162);
+            dataGridViewCellStyle2.ForeColor = Color.FromArgb(148, 163, 184);
+            dataGridViewCellStyle2.SelectionBackColor = Color.FromArgb(30, 41, 59);
+            dataGridViewCellStyle2.SelectionForeColor = Color.FromArgb(148, 163, 184);
+            dataGridViewCellStyle2.WrapMode = DataGridViewTriState.True;
+            dgvKasa.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
             dgvKasa.ColumnHeadersHeight = 42;
             dgvKasa.Columns.AddRange(new DataGridViewColumn[] { dataGridViewTextBoxColumn1, colIslem1, colGelir1, colGider1, colLitre1 });
-            dataGridViewCellStyle17.Alignment = DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle17.BackColor = Color.FromArgb(24, 31, 42);
-            dataGridViewCellStyle17.Font = new Font("Segoe UI Semibold", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 162);
-            dataGridViewCellStyle17.ForeColor = Color.FromArgb(226, 232, 240);
-            dataGridViewCellStyle17.Padding = new Padding(12, 0, 12, 0);
-            dataGridViewCellStyle17.SelectionBackColor = Color.FromArgb(37, 99, 235);
-            dataGridViewCellStyle17.SelectionForeColor = Color.White;
-            dataGridViewCellStyle17.WrapMode = DataGridViewTriState.False;
-            dgvKasa.DefaultCellStyle = dataGridViewCellStyle17;
+            dataGridViewCellStyle8.Alignment = DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle8.BackColor = Color.FromArgb(24, 31, 42);
+            dataGridViewCellStyle8.Font = new Font("Segoe UI Semibold", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 162);
+            dataGridViewCellStyle8.ForeColor = Color.FromArgb(226, 232, 240);
+            dataGridViewCellStyle8.Padding = new Padding(12, 0, 12, 0);
+            dataGridViewCellStyle8.SelectionBackColor = Color.FromArgb(37, 99, 235);
+            dataGridViewCellStyle8.SelectionForeColor = Color.White;
+            dataGridViewCellStyle8.WrapMode = DataGridViewTriState.False;
+            dgvKasa.DefaultCellStyle = dataGridViewCellStyle8;
             dgvKasa.GridColor = Color.FromArgb(42, 52, 68);
             dgvKasa.Location = new Point(11, 11);
             dgvKasa.MultiSelect = false;
             dgvKasa.Name = "dgvKasa";
             dgvKasa.ReadOnly = true;
             dgvKasa.RowHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
-            dataGridViewCellStyle18.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle18.BackColor = Color.FromArgb(24, 31, 42);
-            dataGridViewCellStyle18.Font = new Font("Segoe UI", 9F);
-            dataGridViewCellStyle18.ForeColor = SystemColors.WindowText;
-            dataGridViewCellStyle18.SelectionBackColor = Color.FromArgb(24, 31, 42);
-            dataGridViewCellStyle18.SelectionForeColor = SystemColors.HighlightText;
-            dataGridViewCellStyle18.WrapMode = DataGridViewTriState.True;
-            dgvKasa.RowHeadersDefaultCellStyle = dataGridViewCellStyle18;
+            dataGridViewCellStyle9.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle9.BackColor = Color.FromArgb(24, 31, 42);
+            dataGridViewCellStyle9.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle9.ForeColor = SystemColors.WindowText;
+            dataGridViewCellStyle9.SelectionBackColor = Color.FromArgb(24, 31, 42);
+            dataGridViewCellStyle9.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle9.WrapMode = DataGridViewTriState.True;
+            dgvKasa.RowHeadersDefaultCellStyle = dataGridViewCellStyle9;
             dgvKasa.RowHeadersVisible = false;
             dgvKasa.RowTemplate.Height = 40;
             dgvKasa.ScrollBars = ScrollBars.Vertical;
@@ -354,10 +354,10 @@
             // dataGridViewTextBoxColumn1
             // 
             dataGridViewTextBoxColumn1.DataPropertyName = "Tarih";
-            dataGridViewCellStyle12.Alignment = DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle12.Format = "g";
-            dataGridViewCellStyle12.NullValue = null;
-            dataGridViewTextBoxColumn1.DefaultCellStyle = dataGridViewCellStyle12;
+            dataGridViewCellStyle3.Alignment = DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle3.Format = "g";
+            dataGridViewCellStyle3.NullValue = null;
+            dataGridViewTextBoxColumn1.DefaultCellStyle = dataGridViewCellStyle3;
             dataGridViewTextBoxColumn1.HeaderText = "Tarih";
             dataGridViewTextBoxColumn1.Name = "dataGridViewTextBoxColumn1";
             dataGridViewTextBoxColumn1.ReadOnly = true;
@@ -365,8 +365,8 @@
             // colIslem1
             // 
             colIslem1.DataPropertyName = "Islem";
-            dataGridViewCellStyle13.Alignment = DataGridViewContentAlignment.MiddleCenter;
-            colIslem1.DefaultCellStyle = dataGridViewCellStyle13;
+            dataGridViewCellStyle4.Alignment = DataGridViewContentAlignment.MiddleCenter;
+            colIslem1.DefaultCellStyle = dataGridViewCellStyle4;
             colIslem1.FillWeight = 140F;
             colIslem1.HeaderText = "İşlem";
             colIslem1.Name = "colIslem1";
@@ -375,10 +375,10 @@
             // colGelir1
             // 
             colGelir1.DataPropertyName = "Gelir";
-            dataGridViewCellStyle14.Alignment = DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle14.Format = "N2";
-            dataGridViewCellStyle14.NullValue = null;
-            colGelir1.DefaultCellStyle = dataGridViewCellStyle14;
+            dataGridViewCellStyle5.Alignment = DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle5.Format = "N2";
+            dataGridViewCellStyle5.NullValue = null;
+            colGelir1.DefaultCellStyle = dataGridViewCellStyle5;
             colGelir1.FillWeight = 90F;
             colGelir1.HeaderText = "Gelir";
             colGelir1.Name = "colGelir1";
@@ -387,10 +387,10 @@
             // colGider1
             // 
             colGider1.DataPropertyName = "Gider";
-            dataGridViewCellStyle15.Alignment = DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle15.Format = "N2";
-            dataGridViewCellStyle15.NullValue = null;
-            colGider1.DefaultCellStyle = dataGridViewCellStyle15;
+            dataGridViewCellStyle6.Alignment = DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle6.Format = "N2";
+            dataGridViewCellStyle6.NullValue = null;
+            colGider1.DefaultCellStyle = dataGridViewCellStyle6;
             colGider1.FillWeight = 90F;
             colGider1.HeaderText = "Gider";
             colGider1.Name = "colGider1";
@@ -399,10 +399,10 @@
             // colLitre1
             // 
             colLitre1.DataPropertyName = "Litre";
-            dataGridViewCellStyle16.Alignment = DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle16.Format = "N2";
-            dataGridViewCellStyle16.NullValue = null;
-            colLitre1.DefaultCellStyle = dataGridViewCellStyle16;
+            dataGridViewCellStyle7.Alignment = DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle7.Format = "N2";
+            dataGridViewCellStyle7.NullValue = null;
+            colLitre1.DefaultCellStyle = dataGridViewCellStyle7;
             colLitre1.FillWeight = 80F;
             colLitre1.HeaderText = "Litre";
             colLitre1.Name = "colLitre1";

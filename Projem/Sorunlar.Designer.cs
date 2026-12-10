@@ -33,18 +33,18 @@
             DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
             DataGridViewCellStyle dataGridViewCellStyle9 = new DataGridViewCellStyle();
             DataGridViewCellStyle dataGridViewCellStyle10 = new DataGridViewCellStyle();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges1 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges2 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges3 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges4 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges5 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges6 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             DataGridViewCellStyle dataGridViewCellStyle3 = new DataGridViewCellStyle();
             DataGridViewCellStyle dataGridViewCellStyle4 = new DataGridViewCellStyle();
             DataGridViewCellStyle dataGridViewCellStyle5 = new DataGridViewCellStyle();
             DataGridViewCellStyle dataGridViewCellStyle6 = new DataGridViewCellStyle();
             DataGridViewCellStyle dataGridViewCellStyle7 = new DataGridViewCellStyle();
             DataGridViewCellStyle dataGridViewCellStyle8 = new DataGridViewCellStyle();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges1 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges2 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges3 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges4 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges5 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges6 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             pnlMevcutSorun = new Panel();
             lblMevcutSorun = new Label();
             pnlPompaAriza = new Panel();
@@ -55,18 +55,18 @@
             lblCozulen = new Label();
             timer1 = new System.Windows.Forms.Timer(components);
             dgvSorun = new Guna2DataGridView();
-            baslikAlt = new Guna2HtmlLabel();
-            baslik = new Guna2HtmlLabel();
-            pnlData = new Guna2Panel();
-            dgvScroll = new Guna2VScrollBar();
-            btnSorunBelirt = new Guna2Button();
-            btnSorunCoz = new Guna2Button();
             colTarih1 = new DataGridViewTextBoxColumn();
             colBildiren = new DataGridViewTextBoxColumn();
             colTur1 = new DataGridViewTextBoxColumn();
             colNerede1 = new DataGridViewTextBoxColumn();
             colMesaj1 = new DataGridViewTextBoxColumn();
             colDurum1 = new DataGridViewTextBoxColumn();
+            baslikAlt = new Guna2HtmlLabel();
+            baslik = new Guna2HtmlLabel();
+            pnlData = new Guna2Panel();
+            dgvScroll = new Guna2VScrollBar();
+            btnSorunBelirt = new Guna2Button();
+            btnSorunCoz = new Guna2Button();
             pnlMevcutSorun.SuspendLayout();
             pnlPompaAriza.SuspendLayout();
             pnlKritikSorun.SuspendLayout();
@@ -217,6 +217,7 @@
             dgvSorun.GridColor = Color.FromArgb(42, 52, 68);
             dgvSorun.Location = new Point(10, 11);
             dgvSorun.Name = "dgvSorun";
+            dgvSorun.ReadOnly = true;
             dgvSorun.RowHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
             dataGridViewCellStyle10.Alignment = DataGridViewContentAlignment.MiddleLeft;
             dataGridViewCellStyle10.BackColor = Color.FromArgb(24, 31, 42);
@@ -242,6 +243,7 @@
             dgvSorun.ThemeStyle.HeaderStyle.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 162);
             dgvSorun.ThemeStyle.HeaderStyle.ForeColor = Color.FromArgb(148, 163, 184);
             dgvSorun.ThemeStyle.HeaderStyle.Height = 42;
+            dgvSorun.ThemeStyle.ReadOnly = true;
             dgvSorun.ThemeStyle.RowsStyle.BackColor = Color.FromArgb(24, 31, 42);
             dgvSorun.ThemeStyle.RowsStyle.BorderStyle = DataGridViewCellBorderStyle.None;
             dgvSorun.ThemeStyle.RowsStyle.Font = new Font("Segoe UI Semibold", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 162);
@@ -250,6 +252,67 @@
             dgvSorun.ThemeStyle.RowsStyle.SelectionBackColor = Color.FromArgb(37, 99, 235);
             dgvSorun.ThemeStyle.RowsStyle.SelectionForeColor = Color.White;
             dgvSorun.DataBindingComplete += dgvSorun_DataBindingComplete;
+            // 
+            // colTarih1
+            // 
+            colTarih1.DataPropertyName = "Tarih";
+            dataGridViewCellStyle3.Alignment = DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle3.Format = "g";
+            dataGridViewCellStyle3.NullValue = null;
+            colTarih1.DefaultCellStyle = dataGridViewCellStyle3;
+            colTarih1.HeaderText = "Tarih";
+            colTarih1.Name = "colTarih1";
+            colTarih1.ReadOnly = true;
+            // 
+            // colBildiren
+            // 
+            colBildiren.DataPropertyName = "Bildiren";
+            dataGridViewCellStyle4.Alignment = DataGridViewContentAlignment.MiddleCenter;
+            colBildiren.DefaultCellStyle = dataGridViewCellStyle4;
+            colBildiren.HeaderText = "Bildiren";
+            colBildiren.Name = "colBildiren";
+            colBildiren.ReadOnly = true;
+            // 
+            // colTur1
+            // 
+            colTur1.DataPropertyName = "Tür";
+            dataGridViewCellStyle5.Alignment = DataGridViewContentAlignment.MiddleCenter;
+            colTur1.DefaultCellStyle = dataGridViewCellStyle5;
+            colTur1.HeaderText = "Tür";
+            colTur1.Name = "colTur1";
+            colTur1.ReadOnly = true;
+            // 
+            // colNerede1
+            // 
+            colNerede1.DataPropertyName = "Nerede";
+            dataGridViewCellStyle6.Alignment = DataGridViewContentAlignment.MiddleCenter;
+            colNerede1.DefaultCellStyle = dataGridViewCellStyle6;
+            colNerede1.FillWeight = 50F;
+            colNerede1.HeaderText = "Nerede";
+            colNerede1.Name = "colNerede1";
+            colNerede1.ReadOnly = true;
+            // 
+            // colMesaj1
+            // 
+            colMesaj1.AutoSizeMode = DataGridViewAutoSizeColumnMode.AllCells;
+            colMesaj1.DataPropertyName = "Mesaj";
+            dataGridViewCellStyle7.Alignment = DataGridViewContentAlignment.MiddleCenter;
+            colMesaj1.DefaultCellStyle = dataGridViewCellStyle7;
+            colMesaj1.HeaderText = "Mesaj";
+            colMesaj1.MinimumWidth = 15;
+            colMesaj1.Name = "colMesaj1";
+            colMesaj1.ReadOnly = true;
+            colMesaj1.Width = 62;
+            // 
+            // colDurum1
+            // 
+            colDurum1.DataPropertyName = "Durum";
+            dataGridViewCellStyle8.Alignment = DataGridViewContentAlignment.MiddleCenter;
+            colDurum1.DefaultCellStyle = dataGridViewCellStyle8;
+            colDurum1.FillWeight = 50F;
+            colDurum1.HeaderText = "Durum";
+            colDurum1.Name = "colDurum1";
+            colDurum1.ReadOnly = true;
             // 
             // baslikAlt
             // 
@@ -356,61 +419,6 @@
             btnSorunCoz.TabIndex = 43;
             btnSorunCoz.Text = "SORUN ÇÖZ";
             btnSorunCoz.Click += btnSorunCoz_Click;
-            // 
-            // colTarih1
-            // 
-            colTarih1.DataPropertyName = "Tarih";
-            dataGridViewCellStyle3.Alignment = DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle3.Format = "g";
-            dataGridViewCellStyle3.NullValue = null;
-            colTarih1.DefaultCellStyle = dataGridViewCellStyle3;
-            colTarih1.HeaderText = "Tarih";
-            colTarih1.Name = "colTarih1";
-            // 
-            // colBildiren
-            // 
-            colBildiren.DataPropertyName = "Bildiren";
-            dataGridViewCellStyle4.Alignment = DataGridViewContentAlignment.MiddleCenter;
-            colBildiren.DefaultCellStyle = dataGridViewCellStyle4;
-            colBildiren.HeaderText = "Bildiren";
-            colBildiren.Name = "colBildiren";
-            // 
-            // colTur1
-            // 
-            colTur1.DataPropertyName = "Tür";
-            dataGridViewCellStyle5.Alignment = DataGridViewContentAlignment.MiddleCenter;
-            colTur1.DefaultCellStyle = dataGridViewCellStyle5;
-            colTur1.HeaderText = "Tür";
-            colTur1.Name = "colTur1";
-            // 
-            // colNerede1
-            // 
-            colNerede1.DataPropertyName = "Nerede";
-            dataGridViewCellStyle6.Alignment = DataGridViewContentAlignment.MiddleCenter;
-            colNerede1.DefaultCellStyle = dataGridViewCellStyle6;
-            colNerede1.FillWeight = 50F;
-            colNerede1.HeaderText = "Nerede";
-            colNerede1.Name = "colNerede1";
-            // 
-            // colMesaj1
-            // 
-            colMesaj1.AutoSizeMode = DataGridViewAutoSizeColumnMode.AllCells;
-            colMesaj1.DataPropertyName = "Mesaj";
-            dataGridViewCellStyle7.Alignment = DataGridViewContentAlignment.MiddleCenter;
-            colMesaj1.DefaultCellStyle = dataGridViewCellStyle7;
-            colMesaj1.HeaderText = "Mesaj";
-            colMesaj1.MinimumWidth = 15;
-            colMesaj1.Name = "colMesaj1";
-            colMesaj1.Width = 62;
-            // 
-            // colDurum1
-            // 
-            colDurum1.DataPropertyName = "Durum";
-            dataGridViewCellStyle8.Alignment = DataGridViewContentAlignment.MiddleCenter;
-            colDurum1.DefaultCellStyle = dataGridViewCellStyle8;
-            colDurum1.FillWeight = 50F;
-            colDurum1.HeaderText = "Durum";
-            colDurum1.Name = "colDurum1";
             // 
             // Sorunlar
             // 

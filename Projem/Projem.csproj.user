@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="frmCikisOnay.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmGiris.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmProfil.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmSifreDegistir.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmSorunBelirt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Kasa.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="kntPanel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Personeller.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Pompalar.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Raporlar.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Satislar.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Sorunlar.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Stoklar.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Tanklar.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
